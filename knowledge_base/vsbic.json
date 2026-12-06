@@ -1,0 +1,52 @@
+{
+  "_README": [
+    "This is the ONLY material the assistant may read out to callers.",
+    "",
+    "Admission test for every entry — apply it before adding anything:",
+    "  'If this leaked to a competitor tomorrow, would it cost us anything?'",
+    "  If yes, it does not belong here.",
+    "",
+    "Never in this file: prices, rates, client names, project status,",
+    "subcontractor rates, staff mobile numbers, prequalification claims,",
+    "tender submissions, payment or retention information.",
+    "",
+    "Keys become the enum for the lookup_info tool, so the model can only",
+    "request topics that exist. Adding a key widens what the agent can say;",
+    "review each addition as a security change, not a content change."
+  ],
+
+  "company_identity": {
+    "en": "VSBIC International Contracting LLC is a construction and contracting company based in the United Arab Emirates.",
+    "ar": "في اس بي آي سي للمقاولات الدولية ذ.م.م هي شركة مقاولات وإنشاءات مقرها الإمارات العربية المتحدة."
+  },
+
+  "services_offered": {
+    "en": "We carry out general contracting, fit-out works and MEP works. For anything beyond a general description of what we do, a member of the team will confirm the detail with you directly.",
+    "ar": "نقوم بأعمال المقاولات العامة وأعمال التشطيبات والأعمال الكهروميكانيكية. لأي تفاصيل إضافية، سيتواصل معك أحد أعضاء الفريق مباشرة."
+  },
+
+  "office_hours": {
+    "en": "The office is open Monday to Saturday, from eight in the morning until six in the evening.",
+    "ar": "المكتب مفتوح من الاثنين إلى السبت، من الثامنة صباحاً حتى السادسة مساءً."
+  },
+
+  "office_location": {
+    "en": "Our office is in the United Arab Emirates. I can have someone send you the full address by WhatsApp.",
+    "ar": "مكتبنا في الإمارات العربية المتحدة. يمكنني أن أطلب من أحد الزملاء إرسال العنوان الكامل عبر الواتساب."
+  },
+
+  "how_to_submit_a_quotation": {
+    "en": "Suppliers and subcontractors are welcome to register their details. I can take your company name and number, and the procurement team will contact you.",
+    "ar": "نرحب بتسجيل بيانات الموردين والمقاولين من الباطن. يمكنني أخذ اسم شركتك ورقمك، وسيتواصل معك فريق المشتريات."
+  },
+
+  "job_applications": {
+    "en": "We do not take job applications over the phone. Please send your CV by email, and it will reach the right person.",
+    "ar": "لا نستقبل طلبات التوظيف عبر الهاتف. يرجى إرسال سيرتك الذاتية عبر البريد الإلكتروني."
+  },
+
+  "site_visit_booking": {
+    "en": "I can arrange a provisional appointment for a site visit. It will be confirmed by a member of the team before it is final.",
+    "ar": "يمكنني ترتيب موعد مبدئي لزيارة الموقع. سيتم تأكيده من قبل أحد أعضاء الفريق."
+  }
+}
